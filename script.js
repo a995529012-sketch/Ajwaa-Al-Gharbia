@@ -1,0 +1,1 @@
+document.querySelectorAll('button').forEach(button=>{button.addEventListener('click',()=>{alert('سيتم إضافة صفحة التفاصيل قريبًا.');});});
